@@ -19,16 +19,6 @@
 <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/Django-06B6D4?logo=django&logoColor=white" />
 <img src="https://img.shields.io/badge/Nestjs-DD0031?logo=nestjs&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenTelemetry-425CC7?logo=opentelemetry&logoColor=white" />
-<img src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white" />
-<img src="https://img.shields.io/badge/Loki-F46800?logo=grafana&logoColor=white" />
-<img src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white" />
-<img src="https://img.shields.io/badge/Consul-F24C53?logo=consul&logoColor=white" />
-<img src="https://img.shields.io/badge/Jaeger-66CFE3?logo=jaeger&logoColor=black" />
-
-
-
-
 
 
 <b>Backend</b><br/>
@@ -38,6 +28,14 @@
 <img src="https://img.shields.io/badge/Redis-FF6600?logo=redis&logoColor=white" />
 <img src="https://img.shields.io/badge/Nginx-3ECF8E?logo=nginx&logoColor=white" />
 
+
+<b>Observability</b><br/>
+<img src="https://img.shields.io/badge/OpenTelemetry-425CC7?logo=opentelemetry&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/Loki-F46800?logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white" />
+<img src="https://img.shields.io/badge/Consul-F24C53?logo=consul&logoColor=white" />
+<img src="https://img.shields.io/badge/Jaeger-66CFE3?logo=jaeger&logoColor=black" />
 
 <b>Competitive Programming</b><br/>
 <img src="https://img.shields.io/badge/C-00599C?logo=c%2B%2B&logoColor=white" />
