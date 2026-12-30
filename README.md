@@ -18,10 +18,15 @@
 <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/Django-06B6D4?logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Nestjs-DD0031?logo=nestjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenTelemetry-425CC7?logo=opentelemetry&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/Loki-F46800?logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white" />
+<img src="https://img.shields.io/badge/Consul-F24C53?logo=consul&logoColor=white" />
+<img src="https://img.shields.io/badge/Jaeger-66CFE3?logo=jaeger&logoColor=black" />
+
+
 
 
 
